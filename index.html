@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Quote</title>
+    <style>
+        body {
+            font-family: Arial;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            margin: 0;
+        }
+        .quote-box {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            max-width: 600px;
+        }
+        button {
+            padding: 12px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            background: white;
+            color: #764ba2;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="quote-box">
+        <h1>📈 Daily Wisdom</h1>
+        <p id="quote" style="font-size: 24px; margin: 30px 0;">
+            Click the button for inspiration!
+        </p>
+        <button onclick="newQuote()">New Quote</button>
+    </div>
+
+    <script>
+        const quotes = [
+            "The stock market is a device for transferring money from the impatient to the patient.",
+            "Real estate is the safest investment in the world.",
+            "Don't trade what you can't afford to lose.",
+            "The best time to buy real estate was 20 years ago. The second best time is now.",
+            "In investing, what is comfortable is rarely profitable."
+        ];
+
+        function newQuote() {
+            const random = Math.floor(Math.random() * quotes.length);
+            document.getElementById('quote').textContent = quotes[random];
+        }
+    </script>
+</body>
+</html>
+add quote app
